@@ -1,0 +1,28 @@
+nav {
+    /* margin-bottom: 500px; */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+p{
+    color: white;
+}
+.page-breaker {
+    background-color: black;
+    color: blue;
+    padding: 10px;
+    text-align: center;
+}
+.container.text-center .row {
+    margin-bottom: 1rem;
+}
+
+.container.text-center .row > div {
+    padding: 1.25rem;
+    border: 1px solid #dee2e6;
+    background-color: aqua;
+}
+
+.container.text-center .row > div:nth-child(even) {
+    background-color: aquamarin;
+} 
